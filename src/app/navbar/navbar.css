@@ -1,0 +1,14 @@
+/* Default link */
+.navbar a {
+  font-weight: 400;
+}
+
+/* Active links (Business & Contact will be bold) */
+.navbar a.active-link {
+  font-weight: 700;
+}
+
+/* OVERRIDE for Home only */
+.navbar a.home-link.active-link {
+  font-weight: 400;   /* non-bold */
+}

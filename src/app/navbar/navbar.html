@@ -1,0 +1,48 @@
+
+  
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <img src="https://nestdigital.com/wp-content/uploads/2023/04/Group-82.png"alt="image">
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active fw-semibold" routerLink="home">Home</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" routerLink="business">Business/Services</a></li>
+          <li class="nav-item"><a class="nav-link" routerLink="contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+<a
+  routerLink="/home"
+  routerLinkActive="active-link"
+  [routerLinkActiveOptions]="{ exact: true }"
+  class="home-link"
+>
+  Home
+</a>
+
+<a routerLink="/business-services" routerLinkActive="active-link">
+  Business/Services
+</a>
+
+<a routerLink="/contact" routerLinkActive="active-link">
+  Contact
+</a>
+
+<a routerLink="/home">
+  Home
+</a>
